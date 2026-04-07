@@ -4,7 +4,7 @@ variable "ibmcloud_api_key" {
 
 variable "region" {
   description = "Region where infrastructure is deployed"
-  default     = "br-sao"
+  default     = "jp-tok"
 }
 
 variable "resource_group_name" {
@@ -14,7 +14,7 @@ variable "resource_group_name" {
 
 variable "prefix" {
   description = "Prefix for resource names"
-  default     = "vpc"
+  default     = "vpc-bob"
 }
 
 variable "tags" {
@@ -23,6 +23,7 @@ variable "tags" {
   default     = ["terraform", "vpc"]
 }
 
-variable "vpc_name" {
-  default     = "trial-test-mnr-vpc"
+variable "ssh_public_key" {
+  description = "SSH public key for instance access"
+  default     = "ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABAQC... # Replace with your SSH public key"
 }
