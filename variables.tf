@@ -22,8 +22,3 @@ variable "tags" {
   type        = list(string)
   default     = ["terraform", "vpc"]
 }
-
-variable "ssh_public_key" {
-  description = "SSH public key for instance access"
-  default     = "ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABAQC... # Replace with your SSH public key"
-}

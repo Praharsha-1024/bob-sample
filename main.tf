@@ -15,16 +15,6 @@ data "ibm_resource_group" "resource_group" {
 }
 
 ##############################################################################
-# SSH Key
-##############################################################################
-
-resource "ibm_is_ssh_key" "ssh_key" {
-  name           = "${var.prefix}-ssh-key"
-  public_key     = var.ssh_public_key
-  resource_group = data.ibm_resource_group.resource_group.id
-}
-
-##############################################################################
 # VPC: Default VPC
 ##############################################################################
 
